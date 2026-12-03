@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 14:59:39",
+  "updatedAt": "2026-12-04 07:21:20",
   "totalCount": 30,
   "stocks": [
     {
@@ -202,7 +202,7 @@
       "name": "우리투자스팩1호",
       "priceBand": "2,000~2,000원",
       "confirmedPrice": "2,000원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "291:1",
       "underwriter": "우리투자증권",
       "subDate": "2026.12.02~2026.12.03",
       "refundDate": "2026.12.07",
@@ -216,7 +216,7 @@
       "name": "엔키화이트햇",
       "priceBand": "13,000~16,500원",
       "confirmedPrice": "16,500원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "523.63:1",
       "underwriter": "신영증권",
       "subDate": "2026.12.01~2026.12.02",
       "refundDate": "2026.12.04",
