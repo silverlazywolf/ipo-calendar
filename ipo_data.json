@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-07 13:42:50",
+  "updatedAt": "2026-12-08 02:04:03",
   "totalCount": 30,
   "stocks": [
+    {
+      "name": "범한메카텍(구.두산메카텍)",
+      "priceBand": "22,800~28,000원",
+      "confirmedPrice": "미정",
+      "subscriptionRatio": "0:1",
+      "underwriter": "NH투자증권,유진투자증권,BNK투자증권",
+      "subDate": "2027.01.25~2027.01.26",
+      "refundDate": "2027.01.28",
+      "listingDate": "미정",
+      "institutionalRatio": "0:1",
+      "lockupRatio": "0.00%",
+      "no": "2364",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1"
+    },
     {
       "name": "씨아이에스케미칼",
       "priceBand": "5,000~6,000원",
@@ -17,6 +31,20 @@
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2348&l=&page=1"
     },
     {
+      "name": "태석광학",
+      "priceBand": "17,500~20,200원",
+      "confirmedPrice": "미정",
+      "subscriptionRatio": "0:1",
+      "underwriter": "신한투자증권,대신증권",
+      "subDate": "2027.01.18~2027.01.19",
+      "refundDate": "2027.01.21",
+      "listingDate": "미정",
+      "institutionalRatio": "0:1",
+      "lockupRatio": "0.00%",
+      "no": "2360",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2360&l=&page=1"
+    },
+    {
       "name": "BNK스팩4호",
       "priceBand": "2,000~2,000원",
       "confirmedPrice": "미정",
@@ -29,20 +57,6 @@
       "lockupRatio": "0.00%",
       "no": "2365",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2365&l=&page=1"
-    },
-    {
-      "name": "범한메카텍(구.두산메카텍)",
-      "priceBand": "22,800~28,000원",
-      "confirmedPrice": "미정",
-      "subscriptionRatio": "0:1",
-      "underwriter": "NH투자증권,유진투자증권,BNK투자증권",
-      "subDate": "2026.12.17~2026.12.18",
-      "refundDate": "2026.12.22",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
-      "no": "2364",
-      "url": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1"
     },
     {
       "name": "피지티",
@@ -85,20 +99,6 @@
       "lockupRatio": "0.00%",
       "no": "2341",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
-    },
-    {
-      "name": "태석광학",
-      "priceBand": "17,500~20,200원",
-      "confirmedPrice": "미정",
-      "subscriptionRatio": "0:1",
-      "underwriter": "신한투자증권,대신증권",
-      "subDate": "2026.12.14~2026.12.15",
-      "refundDate": "2026.12.17",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
-      "no": "2360",
-      "url": "https://www.38.co.kr/html/fund/?o=v&no=2360&l=&page=1"
     },
     {
       "name": "엠디에스코리아",
