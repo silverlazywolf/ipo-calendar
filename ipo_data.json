@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 03:00:46",
+  "updatedAt": "2026-12-08 17:39:48",
   "totalCount": 30,
   "stocks": [
     {
@@ -29,6 +29,20 @@
       "lockupRatio": "0.00%",
       "no": "2348",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2348&l=&page=1"
+    },
+    {
+      "name": "이나인페이",
+      "priceBand": "7,500~10,500원",
+      "confirmedPrice": "미정",
+      "subscriptionRatio": "0:1",
+      "underwriter": "한국투자증권",
+      "subDate": "2027.01.19~2027.01.20",
+      "refundDate": "2027.01.22",
+      "listingDate": "미정",
+      "institutionalRatio": "0:1",
+      "lockupRatio": "0.00%",
+      "no": "2361",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1"
     },
     {
       "name": "태석광학",
@@ -71,20 +85,6 @@
       "lockupRatio": "0.00%",
       "no": "2363",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1"
-    },
-    {
-      "name": "이나인페이",
-      "priceBand": "7,500~10,500원",
-      "confirmedPrice": "미정",
-      "subscriptionRatio": "0:1",
-      "underwriter": "한국투자증권",
-      "subDate": "2026.12.16~2026.12.17",
-      "refundDate": "2026.12.21",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
-      "no": "2361",
-      "url": "https://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1"
     },
     {
       "name": "제논",
@@ -145,27 +145,27 @@
     {
       "name": "인터엑스",
       "priceBand": "10,000~13,000원",
-      "confirmedPrice": "미정",
+      "confirmedPrice": "8,000원",
       "subscriptionRatio": "0:1",
       "underwriter": "한국투자증권,BNK투자증권",
       "subDate": "2026.12.09~2026.12.10",
       "refundDate": "2026.12.14",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
+      "listingDate": "2026.12.21",
+      "institutionalRatio": "83.81:1",
+      "lockupRatio": "0.08%",
       "no": "2353",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1"
     },
     {
       "name": "다비오",
       "priceBand": "12,300~16,600원",
-      "confirmedPrice": "미정",
+      "confirmedPrice": "10,000원",
       "subscriptionRatio": "0:1",
       "underwriter": "대신증권",
       "subDate": "2026.12.09~2026.12.10",
       "refundDate": "2026.12.14",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
+      "listingDate": "2026.12.18",
+      "institutionalRatio": "74.28:1",
       "lockupRatio": "0.00%",
       "no": "2358",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2358&l=&page=1"
