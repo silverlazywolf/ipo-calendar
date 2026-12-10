@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 04:47:35",
+  "updatedAt": "2026-12-10 20:36:59",
   "totalCount": 30,
   "stocks": [
     {
@@ -131,14 +131,14 @@
     {
       "name": "데스틴파워",
       "priceBand": "8,000~11,000원",
-      "confirmedPrice": "미정",
+      "confirmedPrice": "6,000원",
       "subscriptionRatio": "0:1",
       "underwriter": "한국투자증권",
       "subDate": "2026.12.11~2026.12.14",
       "refundDate": "2026.12.16",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
+      "listingDate": "2026.12.22",
+      "institutionalRatio": "217.02:1",
+      "lockupRatio": "1.85%",
       "no": "2356",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1"
     },
@@ -160,7 +160,7 @@
       "name": "다비오",
       "priceBand": "12,300~16,600원",
       "confirmedPrice": "10,000원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "5.22:1",
       "underwriter": "대신증권",
       "subDate": "2026.12.09~2026.12.10",
       "refundDate": "2026.12.14",
