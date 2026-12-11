@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 06:42:49",
+  "updatedAt": "2026-12-11 21:22:19",
   "totalCount": 30,
   "stocks": [
     {
@@ -89,7 +89,7 @@
     {
       "name": "제논",
       "priceBand": "9,700~12,200원",
-      "confirmedPrice": "미정",
+      "confirmedPrice": "8,000원",
       "subscriptionRatio": "0:1",
       "underwriter": "삼성증권",
       "subDate": "2026.12.14~2026.12.15",
@@ -103,30 +103,16 @@
     {
       "name": "엠디에스코리아",
       "priceBand": "9,500~11,500원",
-      "confirmedPrice": "미정",
+      "confirmedPrice": "11,500원",
       "subscriptionRatio": "0:1",
       "underwriter": "미래에셋증권",
       "subDate": "2026.12.14~2026.12.15",
       "refundDate": "2026.12.17",
-      "listingDate": "미정",
+      "listingDate": "2026.12.23",
       "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
+      "lockupRatio": "1.07%",
       "no": "2362",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1"
-    },
-    {
-      "name": "KTE",
-      "priceBand": "19,000~23,000원",
-      "confirmedPrice": "미정",
-      "subscriptionRatio": "0:1",
-      "underwriter": "NH투자증권",
-      "subDate": "2026.12.14~2026.12.15",
-      "refundDate": "2026.12.17",
-      "listingDate": "미정",
-      "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
-      "no": "2355",
-      "url": "https://www.38.co.kr/html/fund/?o=v&no=2355&l=&page=1"
     },
     {
       "name": "데스틴파워",
@@ -146,7 +132,7 @@
       "name": "인터엑스",
       "priceBand": "10,000~13,000원",
       "confirmedPrice": "8,000원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "1.60:1",
       "underwriter": "한국투자증권,BNK투자증권",
       "subDate": "2026.12.09~2026.12.10",
       "refundDate": "2026.12.14",
@@ -421,6 +407,20 @@
       "lockupRatio": "29.52%",
       "no": "2322",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1"
+    },
+    {
+      "name": "크리에이츠",
+      "priceBand": "15,000~18,000원",
+      "confirmedPrice": "15,000원",
+      "subscriptionRatio": "6.92:1",
+      "underwriter": "삼성증권",
+      "subDate": "2026.10.20~2026.10.21",
+      "refundDate": "2026.10.23",
+      "listingDate": "2026.10.30",
+      "institutionalRatio": "240.46:1",
+      "lockupRatio": "0.00%",
+      "no": "2323",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2323&l=&page=1"
     }
   ]
 }
