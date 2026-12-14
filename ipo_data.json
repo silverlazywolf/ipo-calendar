@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 05:42:21",
+  "updatedAt": "2026-12-14 20:02:52",
   "totalCount": 30,
   "stocks": [
     {
@@ -94,7 +94,7 @@
       "underwriter": "삼성증권",
       "subDate": "2026.12.14~2026.12.15",
       "refundDate": "2026.12.17",
-      "listingDate": "미정",
+      "listingDate": "2026.12.24",
       "institutionalRatio": "0:1",
       "lockupRatio": "0.00%",
       "no": "2341",
@@ -109,7 +109,7 @@
       "subDate": "2026.12.14~2026.12.15",
       "refundDate": "2026.12.17",
       "listingDate": "2026.12.23",
-      "institutionalRatio": "0:1",
+      "institutionalRatio": "879.92:1",
       "lockupRatio": "1.07%",
       "no": "2362",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1"
