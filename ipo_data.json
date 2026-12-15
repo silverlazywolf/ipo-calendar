@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 09:02:06",
+  "updatedAt": "2026-12-16 02:05:46",
   "totalCount": 30,
   "stocks": [
     {
@@ -90,7 +90,7 @@
       "name": "제논",
       "priceBand": "9,700~12,200원",
       "confirmedPrice": "8,000원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "123.88:1",
       "underwriter": "삼성증권",
       "subDate": "2026.12.14~2026.12.15",
       "refundDate": "2026.12.17",
@@ -104,7 +104,7 @@
       "name": "엠디에스코리아",
       "priceBand": "9,500~11,500원",
       "confirmedPrice": "11,500원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "1795.57:1",
       "underwriter": "미래에셋증권",
       "subDate": "2026.12.14~2026.12.15",
       "refundDate": "2026.12.17",
@@ -118,7 +118,7 @@
       "name": "데스틴파워",
       "priceBand": "8,000~11,000원",
       "confirmedPrice": "6,000원",
-      "subscriptionRatio": "0:1",
+      "subscriptionRatio": "41.38:1",
       "underwriter": "한국투자증권",
       "subDate": "2026.12.11~2026.12.14",
       "refundDate": "2026.12.16",
