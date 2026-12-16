@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 10:15:41",
+  "updatedAt": "2026-12-16 10:48:00",
   "totalCount": 30,
   "stocks": [
     {
@@ -270,15 +270,15 @@
     },
     {
       "name": "옵토닉스",
-      "priceBand": "10,000~12,000원",
-      "confirmedPrice": "12,000원",
-      "subscriptionRatio": "1343.32:1",
-      "underwriter": "한국투자증권",
-      "subDate": "2026.11.05~2026.11.06",
-      "refundDate": "2026.11.10",
-      "listingDate": "2026.11.17",
-      "institutionalRatio": "1201.81:1",
-      "lockupRatio": "5.62%",
+      "priceBand": "미정",
+      "confirmedPrice": "미정",
+      "subscriptionRatio": "0:1",
+      "underwriter": "미확인",
+      "subDate": "미정",
+      "refundDate": "미정",
+      "listingDate": "미정",
+      "institutionalRatio": "0:1",
+      "lockupRatio": "0.0%",
       "no": "2338",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2338&l=&page=1"
     },
