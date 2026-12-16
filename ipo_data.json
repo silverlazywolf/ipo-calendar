@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 02:05:46",
+  "updatedAt": "2026-12-16 10:15:41",
   "totalCount": 30,
   "stocks": [
     {
@@ -57,6 +57,20 @@
       "lockupRatio": "0.00%",
       "no": "2360",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2360&l=&page=1"
+    },
+    {
+      "name": "제이앤티지",
+      "priceBand": "21,000~26,000원",
+      "confirmedPrice": "미정",
+      "subscriptionRatio": "0:1",
+      "underwriter": "대신증권,NH투자증권",
+      "subDate": "2027.01.13~2027.01.14",
+      "refundDate": "2027.01.18",
+      "listingDate": "미정",
+      "institutionalRatio": "0:1",
+      "lockupRatio": "0.00%",
+      "no": "2366",
+      "url": "https://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1"
     },
     {
       "name": "BNK스팩4호",
@@ -407,20 +421,6 @@
       "lockupRatio": "29.52%",
       "no": "2322",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1"
-    },
-    {
-      "name": "크리에이츠",
-      "priceBand": "15,000~18,000원",
-      "confirmedPrice": "15,000원",
-      "subscriptionRatio": "6.92:1",
-      "underwriter": "삼성증권",
-      "subDate": "2026.10.20~2026.10.21",
-      "refundDate": "2026.10.23",
-      "listingDate": "2026.10.30",
-      "institutionalRatio": "240.46:1",
-      "lockupRatio": "0.00%",
-      "no": "2323",
-      "url": "https://www.38.co.kr/html/fund/?o=v&no=2323&l=&page=1"
     }
   ]
 }
