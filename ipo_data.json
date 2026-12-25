@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 22:01:28",
+  "updatedAt": "2026-12-25 12:27:31",
   "totalCount": 30,
   "stocks": [
     {
@@ -32,15 +32,15 @@
     },
     {
       "name": "범한메카텍(구.두산메카텍)",
-      "priceBand": "22,800~28,000원",
+      "priceBand": "미정",
       "confirmedPrice": "미정",
       "subscriptionRatio": "0:1",
-      "underwriter": "NH투자증권,유진투자증권,BNK투자증권",
-      "subDate": "2027.01.25~2027.01.26",
-      "refundDate": "2027.01.28",
+      "underwriter": "미확인",
+      "subDate": "미정",
+      "refundDate": "미정",
       "listingDate": "미정",
       "institutionalRatio": "0:1",
-      "lockupRatio": "0.00%",
+      "lockupRatio": "0.0%",
       "no": "2364",
       "url": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1"
     },
